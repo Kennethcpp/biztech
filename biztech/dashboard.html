@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Investment Portal</title>
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <link rel="stylesheet" href="css/indexstyle.css">
+	
+</head>
+<body>
+    <aside class="sidebar" id="sidebar">
+        <div class="logo">InvestPortal</div>
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a class="nav-link active" data-section="overview">
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/></svg>
+                    Overview
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-section="deposit">
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-11a1 1 0 10-2 0v3.586L7.707 9.293a1 1 0 00-1.414 1.414l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L11 10.586V7z"/></svg>
+                    Deposit
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-section="invest">
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M8.433 7.418c.155-.103.346-.196.567-.267v1.698a2.305 2.305 0 01-.567-.267C8.07 8.34 8 8.114 8 8c0-.114.07-.34.433-.582zM11 12.849v-1.698c.22.071.412.164.567.267.364.243.433.468.433.582 0 .114-.07.34-.433.582a2.305 2.305 0 01-.567.267z"/><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-13a1 1 0 10-2 0v.092a4.535 4.535 0 00-1.676.662C6.602 6.234 6 7.009 6 8c0 .99.602 1.765 1.324 2.246.48.32 1.054.545 1.676.662v1.941c-.391-.127-.68-.317-.843-.504a1 1 0 10-1.51 1.31c.562.649 1.413 1.076 2.353 1.253V15a1 1 0 102 0v-.092a4.535 4.535 0 001.676-.662C13.398 13.766 14 12.991 14 12c0-.99-.602-1.765-1.324-2.246A4.535 4.535 0 0011 9.092V7.151c.391.127.68.317.843.504a1 1 0 101.511-1.31c-.563-.649-1.413-1.076-2.354-1.253V5z"/></svg>
+                    Invest
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-section="investments">
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/><path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 4a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z"/></svg>
+                    My Investments
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-section="withdraw">
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z"/></svg>
+                    Withdraw
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" data-section="transactions">
+                    <svg fill="currentColor" viewBox="0 0 20 20"><path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/><path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm9.707 5.707a1 1 0 00-1.414-1.414L9 12.586l-1.293-1.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/></svg>
+                    Transactions
+                </a>
+            </li>
+        </ul>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </aside>
+
+    <main class="main-content">
+        <header class="header">
+            <div>
+                <button class="mobile-menu-btn" onclick="toggleSidebar()">☰ Menu</button>
+                <h1 id="pageTitle">Dashboard Overview</h1>
+            </div>
+            <div class="user-info">
+                <div>
+                    <div style="font-weight: 600;" id="userName">Loading...</div>
+                    <div style="font-size: 12px; color: #999;" id="userEmail">Loading...</div>
+                </div>
+                <div class="user-avatar" id="userAvatar">U</div>
+            </div>
+        </header>
+
+        <section class="content-section active" id="overview-section">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon icon-blue">
+                        <svg fill="currentColor" width="24" height="24" viewBox="0 0 20 20"><path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"/><path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"/></svg>
+                    </div>
+                    <div class="stat-label">Available Balance</div>
+                    <div class="stat-value" id="balance">₦0.00</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon icon-green">
+                        <svg fill="currentColor" width="24" height="24" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M12 7a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0V8.414l-4.293 4.293a1 1 0 01-1.414 0L8 10.414l-4.293 4.293a1 1 0 01-1.414-1.414l5-5a1 1 0 011.414 0L11 10.586 14.586 7H12z"/></svg>
+                    </div>
+                    <div class="stat-label">Total Invested</div>
+                    <div class="stat-value" id="totalInvested">₦0.00</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon icon-purple">
+                        <svg fill="currentColor" width="24" height="24" viewBox="0 0 20 20"><path d="M8.433 7.418c.155-.103.346-.196.567-.267v1.698a2.305 2.305 0 01-.567-.267C8.07 8.34 8 8.114 8 8c0-.114.07-.34.433-.582zM11 12.849v-1.698c.22.071.412.164.567.267.364.243.433.468.433.582 0 .114-.07.34-.433.582a2.305 2.305 0 01-.567.267z"/><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-13a1 1 0 10-2 0v.092a4.535 4.535 0 00-1.676.662C6.602 6.234 6 7.009 6 8c0 .99.602 1.765 1.324 2.246.48.32 1.054.545 1.676.662v1.941c-.391-.127-.68-.317-.843-.504a1 1 0 10-1.51 1.31c.562.649 1.413 1.076 2.353 1.253V15a1 1 0 102 0v-.092a4.535 4.535 0 001.676-.662C13.398 13.766 14 12.991 14 12c0-.99-.602-1.765-1.324-2.246A4.535 4.535 0 0011 9.092V7.151c.391.127.68.317.843.504a1 1 0 101.511-1.31c-.563-.649-1.413-1.076-2.354-1.253V5z"/></svg>
+                    </div>
+                    <div class="stat-label">Active Investments</div>
+                    <div class="stat-value" id="activeInvestments">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon icon-orange">
+                        <svg fill="currentColor" width="24" height="24" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z"/></svg>
+                    </div>
+                    <div class="stat-label">Total Withdrawn</div>
+                    <div class="stat-value" id="totalWithdrawn">₦0.00</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">Recent Investments</div>
+                <div id="recentInvestments">Loading...</div>
+            </div>
+        </section>
+
+        <section class="content-section" id="deposit-section">
+            <div class="card">
+                <div class="card-header">Deposit Funds</div>
+                <div id="depositMessage"></div>
+                <form id="depositForm">
+                    <div class="form-group">
+                        <label>Current Balance: <strong id="depositCurrentBalance">₦0.00</strong></label>
+                    </div>
+                    <div class="form-group">
+                        <label for="depositAmount">Deposit Amount (₦)</label>
+                        <input type="number" id="depositAmount" min="10" step="0.01" required placeholder="Enter amount (minimum ₦10)">
+                        <small style="color: #999;">Minimum deposit: ₦10</small>
+                    </div>
+                    <button type="submit" class="btn btn-success" id="depositBtn">
+                        <svg style="width: 20px; height: 20px; margin-right: 8px; vertical-align: middle;" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-11a1 1 0 10-2 0v3.586L7.707 9.293a1 1 0 00-1.414 1.414l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L11 10.586V7z"/></svg>
+                        Deposit with Paystack
+                    </button>
+                </form>
+            </div>
+
+            <div class="card">
+                <div class="card-header">Recent Deposits</div>
+                <div id="depositsList">Loading...</div>
+            </div>
+        </section>
+
+        <section class="content-section" id="invest-section">
+            <div class="card">
+                <div class="card-header">Choose Investment Plan</div>
+                <div id="investmentPlans">Loading plans...</div>
+            </div>
+        </section>
+
+        <section class="content-section" id="investments-section">
+            <div class="card">
+                <div class="card-header">My Investments</div>
+                <div id="myInvestmentsList">Loading...</div>
+            </div>
+        </section>
+
+        <section class="content-section" id="withdraw-section">
+            <div class="card">
+                <div class="card-header">Withdraw Funds</div>
+                <div id="withdrawMessage"></div>
+                <form id="withdrawForm">
+                    <div class="form-group">
+                        <label>Available Balance: <strong id="withdrawBalance">₦0.00</strong></label>
+                    </div>
+                    <div class="form-group">
+                        <label for="withdrawAmount">Withdrawal Amount (₦)</label>
+                        <input type="number" id="withdrawAmount" min="10" step="0.01" required placeholder="Enter amount (minimum ₦10)">
+                    </div>
+                    <div class="form-group">
+                        <label for="withdrawMethod">Withdrawal Method</label>
+                        <select id="withdrawMethod" required>
+                            <option value="">Select method</option>
+                            <option value="bank_transfer">Bank Transfer</option>
+                            <option value="paypal">PayPal</option>
+                            <option value="crypto">Cryptocurrency</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="withdrawDetails">Account Details</label>
+                        <textarea id="withdrawDetails" rows="4" required placeholder="Enter your account details (account number, email, wallet address, etc.)"></textarea>
+                    </div>
+                    <button type="submit" class="btn" id="withdrawBtn">Submit Withdrawal Request</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="content-section" id="transactions-section">
+            <div class="card">
+                <div class="card-header">Transaction History</div>
+                <div id="transactionsList">Loading...</div>
+            </div>
+        </section>
+    </main>
+
+    <button class="quick-deposit-btn" onclick="quickDeposit()" title="Quick Deposit">+</button>
+
+    <div class="modal" id="investModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeInvestModal()">&times;</span>
+            <h2 class="modal-header">Create Investment</h2>
+            <div id="investModalMessage"></div>
+            <form id="investForm">
+                <input type="hidden" id="selectedPlanId">
+                <div class="form-group">
+                    <label>Plan: <strong id="selectedPlanName"></strong></label>
+                </div>
+                <div class="form-group">
+                    <label>ROI: <strong id="selectedPlanROI"></strong></label>
+                </div>
+                <div class="form-group">
+                    <label for="investAmount">Investment Amount (₦)</label>
+                    <input type="number" id="investAmount" step="0.01" required>
+                    <small id="investAmountRange"></small>
+                </div>
+                <div class="form-group">
+                    <label for="investDuration">Duration (Days)</label>
+                    <input type="number" id="investDuration" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label>Expected Return: <strong id="expectedReturn">₦0.00</strong></label>
+                </div>
+                <button type="submit" class="btn" id="investSubmitBtn">Confirm Investment</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/dashboardscript.js"></script>
+</body>
+</html>

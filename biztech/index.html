@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InvestPortal - Build Your Wealth with Confidence</title>
+    <link rel="stylesheet" href="css/indexstyle.css">
+  
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">BizTechPro</a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#plans">Investment Plans</a>
+                <a href="#how-it-works">How It Works</a>
+            </div>
+            <div class="nav-cta">
+                <a href="login.html" class="btn-login">Login</a>
+                <a href="register.html" class="btn-signup">Register</a>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-overlay" id="mobileOverlay" onclick="toggleMobileMenu()"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <span class="logo">InvestPortal</span>
+            <button class="mobile-menu-close" onclick="toggleMobileMenu()">×</button>
+        </div>
+        <ul class="mobile-menu-links">
+            <li><a href="#features" onclick="toggleMobileMenu()">Features</a></li>
+            <li><a href="#plans" onclick="toggleMobileMenu()">Investment Plans</a></li>
+            <li><a href="#how-it-works" onclick="toggleMobileMenu()">How It Works</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Get Started</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Build Your Wealth with Confidence</h1>
+            <p>We make investing simple and more accessible for everyone. Whatever your financial goals are, we can help you achieve them with confidence and peace of mind.</p>
+            <a href="register.html" class="hero-cta">Get Started Today</a>
+            <p class="risk-notice">Investments can go down in value as well as up, and you may get back less than you put in.</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose InvestPortal?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Expert Portfolio Management</h3>
+                    <p>Our investment experts build and manage your portfolio, giving your wealth the best chance to grow with carefully selected investment opportunities.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure & Transparent</h3>
+                    <p>Your investments are protected with bank-level security. Track your portfolio performance in real-time with complete transparency.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Competitive Returns</h3>
+                    <p>Access high-yield investment plans with competitive returns tailored to your risk profile and financial goals.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Easy Access Anywhere</h3>
+                    <p>Manage your investments on the go with our user-friendly dashboard. Monitor performance and make decisions from any device.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Quick Withdrawals</h3>
+                    <p>Access your funds when you need them. Fast and hassle-free withdrawal processing within 24-48 hours.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Goal-Based Investing</h3>
+                    <p>Set your financial goals and we'll help you create a customized investment strategy to achieve them.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Plans -->
+    <section class="plans" id="plans">
+        <div class="container">
+            <h2 class="section-title">Choose Your Investment Plan</h2>
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <div class="plan-name">Starter Plan</div>
+                    <div class="plan-roi">5-10% ROI</div>
+                    <ul class="plan-features">
+                        <li>Minimum investment: $100</li>
+                        <li>Flexible duration</li>
+                        <li>Low risk tolerance</li>
+                        <li>Perfect for beginners</li>
+                        <li>24/7 customer support</li>
+                    </ul>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-name">Growth Plan</div>
+                    <div class="plan-roi">10-20% ROI</div>
+                    <ul class="plan-features">
+                        <li>Minimum investment: $500</li>
+                        <li>Medium risk/reward</li>
+                        <li>Quarterly returns</li>
+                        <li>Portfolio diversification</li>
+                        <li>Priority support</li>
+                    </ul>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-name">Premium Plan</div>
+                    <div class="plan-roi">20-35% ROI</div>
+                    <ul class="plan-features">
+                        <li>Minimum investment: $2,000</li>
+                        <li>High return potential</li>
+                        <li>Dedicated account manager</li>
+                        <li>Advanced strategies</li>
+                        <li>VIP support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Simpler Investing Starts Here</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Create Your Account</h3>
+                    <p>Sign up in minutes with just your email and basic information. No complicated paperwork required.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Choose Your Plan</h3>
+                    <p>Select an investment plan that matches your financial goals and risk tolerance.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Make Your Investment</h3>
+                    <p>Fund your account securely and watch your investment start working for you immediately.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Track & Grow</h3>
+                    <p>Monitor your portfolio performance in real-time and watch your wealth grow with confidence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>$10M+</h3>
+                    <p>Assets Under Management</p>
+                </div>
+                <div class="stat-item">
+                    <h3>5,000+</h3>
+                    <p>Active Investors</p>
+                </div>
+                <div class="stat-item">
+                    <h3>98%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24/7</h3>
+                    <p>Customer Support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Start Your Investment Journey?</h2><hr>
+            <p>Join thousands of investors who are already building their wealth with InvestPortal. Take the first step towards financial freedom today.</p>
+            <a href="register.html" class="cta-button">Create Account Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>InvestPortal</h3>
+                <p>Making investing simpler and more accessible for everyone. Build your wealth with confidence.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Products</h3>
+                <ul>
+                    <li><a href="#plans">Investment Plans</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="dashboard.html">Portfolio Dashboard</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Risk Disclosure</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 InvestPortal. All rights reserved. Investments carry risk. Your capital is at risk.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const overlay = document.getElementById('mobileOverlay');
+            menu.classList.toggle('active');
+            overlay.classList.toggle('active');
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Check if user is already logged in
+        window.addEventListener('DOMContentLoaded', function() {
+            const currentUser = localStorage.getItem('currentUser');
+            if (currentUser) {
+                // Update nav buttons for logged-in users
+                const navCta = document.querySelector('.nav-cta');
+                if (navCta) {
+                    navCta.innerHTML = '<a href="dashboard.html" class="btn-signup">Go to Dashboard</a>';
+                }
+            }
+        });
+    </script>
+</body>
+</html>
